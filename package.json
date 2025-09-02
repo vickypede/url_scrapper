@@ -1,0 +1,18 @@
+{
+  "name": "url_scrapper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "One-off tree discovery tool for club sub-links",
+  "scripts": {
+    "discover": "node discover-tree.js",
+    "discover:sportwitness": "node discover-tree.js --seed=https://sportwitness.co.uk/category/premier-league/ --maxDepth=2 --out=sources.json --filterPL",
+    "seed": "node seed-firebase.js sources.json"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "got": "^14.0.0"
+  }
+}
